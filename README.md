@@ -7,10 +7,12 @@ the Combine's own tracking system predicts in-game top speed more cleanly than t
 ## Reproduce
 
 ```bash
+pip install -r requirements.txt
 # 1. place the nine competition CSVs in ./data  (2.148 GiB, CC BY-NC — not redistributed here)
 # 2. run the analysis (CPU only, ~95 s, peak 689 MiB)
-python analysis.py --stage all
-# 3. regenerate every figure
+#    analysis.py defaults to ~/.dsh/work/nfl/{data,phase1_out}; point it at this repo:
+NFL_DATA="$PWD/data" NFL_OUT="$PWD/phase1_out" python analysis.py --stage all
+# 3. regenerate every figure (figs.py reads ./phase1_out and ./data)
 python figs.py
 ```
 
