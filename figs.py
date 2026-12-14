@@ -33,8 +33,9 @@ from scipy import stats
 # paths
 # --------------------------------------------------------------------------- #
 ROOT = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(ROOT, "phase1_out")
-DATA = os.path.join(ROOT, "data")
+# Same overrides as analysis.py, so a relocated run stays consistent.
+OUT = os.path.expanduser(os.environ.get("NFL_OUT", os.path.join(ROOT, "phase1_out")))
+DATA = os.path.expanduser(os.environ.get("NFL_DATA", os.path.join(ROOT, "data")))
 FIG = os.path.join(ROOT, "fig")
 os.makedirs(FIG, exist_ok=True)
 CACHE = os.path.join(FIG, ".profile_cache.npz")

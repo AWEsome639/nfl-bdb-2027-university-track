@@ -13,7 +13,7 @@ pip install -r requirements.txt
 #    defaults to ./data and ./phase1_out beside the script;
 #    override with NFL_DATA / NFL_OUT if your CSVs live elsewhere
 python analysis.py --stage all
-# 3. regenerate every figure (figs.py reads ./phase1_out and ./data)
+# 3. regenerate every figure (figs.py reads the same NFL_DATA / NFL_OUT locations)
 python figs.py
 ```
 
