@@ -18,8 +18,8 @@ A single reproducible script that
   stage  all       : everything above, in order
 
 Run:  OMP_NUM_THREADS=1 python3 analysis.py --stage all
-Data: ~/.dsh/work/nfl/data/   (9 competition CSVs, 2.15 GiB)
-Out : ~/.dsh/work/nfl/phase1_out/
+Data: ./data/ beside this script (9 competition CSVs, 2.15 GiB; override with NFL_DATA)
+Out : ./phase1_out/ beside this script (override with NFL_OUT)
 """
 from __future__ import annotations
 
@@ -42,8 +42,9 @@ warnings.filterwarnings("ignore", category=FutureWarning)
 # --------------------------------------------------------------------------- #
 # paths / constants
 # --------------------------------------------------------------------------- #
-DATA = os.path.expanduser(os.environ.get("NFL_DATA", "~/.dsh/work/nfl/data"))
-OUT = os.path.expanduser(os.environ.get("NFL_OUT", "~/.dsh/work/nfl/phase1_out"))
+_ROOT = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.expanduser(os.environ.get("NFL_DATA", os.path.join(_ROOT, "data")))
+OUT = os.path.expanduser(os.environ.get("NFL_OUT", os.path.join(_ROOT, "phase1_out")))
 os.makedirs(OUT, exist_ok=True)
 
 # Combine 40-yard dash: yard marks in the file's coordinate system
