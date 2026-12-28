@@ -1,5 +1,9 @@
 # NFL Big Data Bowl 2027 — University Track entry
 
+<p align="center">
+  <img src="https://aka.doubaocdn.com/s/3cudxCqHi9" width="100%" alt="俯视抽象球场：细线方格与发光轨迹">
+</p>
+
 **One-line finding.** The stopwatch is not the measurement you want: top speed measured by
 the Combine's own tracking system predicts in-game top speed more cleanly than the official
 40-yard dash time does.
