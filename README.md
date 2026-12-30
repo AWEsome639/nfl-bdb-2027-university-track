@@ -56,6 +56,18 @@ inventory → Combine kinematics → separation → statistics → in-game linka
 - **稳健性有限**：留一赛季 r 落在 +0.187 到 +0.331 之间；三条检验做 Bonferroni 后过不了（α = 0.0167）。所以这是「更干净的测量」，不是「新发现」。
 - **不推翻 40 码**：它仍是选材标准。这里只是说，Combine 自家 tracking 系统测的极速，比秒表读数更贴近场上极速。
 
+## 秒表量什么，tracking 量什么
+
+- **40 码量的是加速。** 起步、反应、起跑姿势全落在那几个秒里，读数里有一部分本来就不属于「场上极速」。
+- **tracking 量的是极速。** 同一套系统在赛道内量的就是峰值速度，跟场上峰值是同一件事，误差来源也接近，所以 r 更干净：+0.297 对 −0.327。
+- **两条相关都很窄。** n = 57 和 73，留一赛季 r 落在 +0.187 到 +0.331 之间，Bonferroni 过不了。结论只能落在「哪种测量更准」，落不到「谁更快」。
+
+<p align="center">
+  <img src="https://aka.doubaocdn.com/s/RIz62dsFb4" width="100%" alt="俯视细线网格上散着许多极小的电蓝光点，一条柔和弧线穿过去停在右端一枚薄荷绿光点">
+</p>
+
+<p align="center"><i>网格是数据，弧线是那 73 个人。弧线穿过去停在右侧那一枚光点上——它量的是峰值，不是起跑。外链为 30 天签名票据，到期需替换。</i></p>
+
 ## License
 
 Code MIT. The competition CSVs are CC BY-NC and are **not** redistributed in this repository.
