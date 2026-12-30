@@ -50,6 +50,12 @@ inventory → Combine kinematics → separation → statistics → in-game linka
 - `combine_tracking` contains 32,095 rows of `BALL`; leaving them in reports a 52.7 mph
   "top speed" that no human ran.
 
+## 结论的边界
+
+- **样本不大**：两条相关都只有 57 人或 73 人，多容一个赛季就可能翻向。
+- **稳健性有限**：留一赛季 r 落在 +0.187 到 +0.331之间；三条检验做 Bonferroni 后过不了（α = 0.0167）。所以这是「更干净的测量」，不是「新发现」。
+- **不推翻 40 码**：它仍是选材标准。这里只是说，Combine 自家 tracking 系统测的极速，比秒表读数更贴近场上极速。
+
 ## License
 
 Code MIT. The competition CSVs are CC BY-NC and are **not** redistributed in this repository.
